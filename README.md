@@ -1,5 +1,7 @@
 # Seltz MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-seltz-ai-seltz-mcp-d806a8e2/badge.svg)](https://www.tensorblock.co/mcp/servers/github-seltz-ai-seltz-mcp-d806a8e2)
+
 Fast, accurate web search and page fetching for AI agents, through the hosted Seltz MCP server.
 
 Seltz hosts the server, so there is nothing to install or update. You need a Seltz account, which you can create in the [Seltz Console](https://console.seltz.ai).
